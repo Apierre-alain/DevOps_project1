@@ -1,0 +1,8 @@
+version: '3.8'
+
+services:
+  app:
+    image: 'app-devops:1.0'
+    ports:
+      - '8080:3001'
+    container_name: app-devops
